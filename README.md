@@ -121,8 +121,6 @@ Chrome extension that auto-regulates tab volume with **real-time FFT analysis** 
 
 <img src="https://streak-stats.demolab.com?user=Almogod&theme=tokyonight&hide_border=true&background=0D1117&ring=24C6DC&fire=24C6DC&currStreakLabel=24C6DC" height="170"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Almogod&bg_color=0D1117&color=24C6DC&line=7F5AF0&point=FFFFFF&area=true&area_color=302B63&hide_border=true&custom_title=Contribution%20Graph" width="100%"/>
-
 </div>
 
 <br/>
