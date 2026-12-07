@@ -25,9 +25,9 @@ class Pradyum:
     education  = "B.Tech, Artificial Intelligence @ Royal Global University (’28)"
     experience = ["Forward Development Engineer Intern @ QCecuring",
                   "Technical SEO Intern @ QCecuring"]
-    focus      = ["Generative AI", "Agentic systems", "Local-first / privacy-preserving AI"]
+    focus      = ["Generative AI", "Agentic systems", "Local-first / privacy-preserving AI", "Machine Learning"]
     currently  = "Shipping tools that turn messy real-world data into something useful"
-    looking_for = "AI/ML & GenAI internships"
+    looking_for = "AI/ML & GenAI internships", "Freelance Projects"
 
     def motto(self):
         return "Curious, a little obsessive, always building something."
